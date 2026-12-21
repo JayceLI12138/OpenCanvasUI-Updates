@@ -1,16 +1,16 @@
 {
     "version":  "1.5.4R1",
     "date":  "2026-12-21",
-    "changelog":  "1. 画布 ↔ ComfyUI 任务取消/中断实时双向同步：ComfyUI 侧中断或清空队列时画布毫秒级同步停止归零，画布点击停止/清除任务时同步取消排队并中断 ComfyUI 运行中任务；\n2. 顶栏恢复本机 ComfyUI 实时连接状态指示灯（绿灯已连接/红灯未连接一键启动）与 10 秒后台心跳自动重连；\n3. 修复 16G 显存 UniBlockSwap 显存优化因可选插件缺失被整组跳过的卡死 Bug（改为各节点独立挂载），并统一 MiniMax H3 视频 VAE 优先选用 fp16；\n4. 启用 R 修订号体系（小修复发 R1/R2，大功能再升主版本），支持一键无感热更新。",
+    "changelog":  "1. 画布 ↔ ComfyUI 任务取消/中断实时双向同步：ComfyUI 侧中断或清空队列时画布毫秒级同步停止归零，画布点击停止/清除任务时同步取消排队并中断 ComfyUI 运行中任务；\n2. 顶栏恢复本机 ComfyUI 实时连接状态指示灯（绿灯已连接/红灯未连接一键启动）与 10 秒后台心跳自动重连；\n3. 修复 16G 显存 UniBlockSwap 显存优化因可选插件缺失被整组跳过的卡死 Bug（改为各节点独立挂载），并统一 MiniMax H3 视频 VAE 优先选用 fp16；\n4. 修复在线更新器因 jsDelivr 7天本地缓存导致顶栏绿灯不自动闪烁的问题：禁用 Chromium 本地 HTTP 缓存并升级为三路并发取最新版；启用 R 修订号体系。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
     "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R1/OpenCanvasUI_Patch_v1.5.4R1.zip",
-    "package_sha256":  "395c32483cea571769c2d6a8eb966f3d9cbcc85034b4b82658d7eee4434ed432",
+    "package_sha256":  "f1f75bdf8983efbe65cc62db56a5883597532a4e72cdfe6502a98b2dda91017e",
     "history":  [
                     {
                         "version":  "1.5.4R1",
                         "date":  "2026-12-21",
-                        "notes":  "1. 画布 ↔ ComfyUI 任务取消/中断实时双向同步：ComfyUI 侧中断或清空队列时画布毫秒级同步停止归零，画布点击停止/清除任务时同步取消排队并中断 ComfyUI 运行中任务；\n2. 顶栏恢复本机 ComfyUI 实时连接状态指示灯（绿灯已连接/红灯未连接一键启动）与 10 秒后台心跳自动重连；\n3. 修复 16G 显存 UniBlockSwap 显存优化因可选插件缺失被整组跳过的卡死 Bug（改为各节点独立挂载），并统一 MiniMax H3 视频 VAE 优先选用 fp16；\n4. 启用 R 修订号体系（小修复发 R1/R2，大功能再升主版本），支持一键无感热更新。"
+                        "notes":  "1. 画布 ↔ ComfyUI 任务取消/中断实时双向同步：ComfyUI 侧中断或清空队列时画布毫秒级同步停止归零，画布点击停止/清除任务时同步取消排队并中断 ComfyUI 运行中任务；\n2. 顶栏恢复本机 ComfyUI 实时连接状态指示灯（绿灯已连接/红灯未连接一键启动）与 10 秒后台心跳自动重连；\n3. 修复 16G 显存 UniBlockSwap 显存优化因可选插件缺失被整组跳过的卡死 Bug（改为各节点独立挂载），并统一 MiniMax H3 视频 VAE 优先选用 fp16；\n4. 修复在线更新器因 jsDelivr 7天本地缓存导致顶栏绿灯不自动闪烁的问题：禁用 Chromium 本地 HTTP 缓存并升级为三路并发取最新版；启用 R 修订号体系。"
                     },
                     {
                         "version":  "1.5.4",
