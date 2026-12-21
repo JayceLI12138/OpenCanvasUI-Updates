@@ -1,12 +1,17 @@
 {
-    "version":  "1.5.4R1",
+    "version":  "1.5.4R2",
     "date":  "2026-12-21",
-    "changelog":  "1. 画布 ↔ ComfyUI 任务取消/中断实时双向同步：ComfyUI 侧中断或清空队列时画布毫秒级同步停止归零，画布点击停止/清除任务时同步取消排队并中断 ComfyUI 运行中任务；\n2. 顶栏恢复本机 ComfyUI 实时连接状态指示灯（绿灯已连接/红灯未连接一键启动）与 10 秒后台心跳自动重连；\n3. 修复 16G 显存 UniBlockSwap 显存优化因可选插件缺失被整组跳过的卡死 Bug（改为各节点独立挂载），并统一 MiniMax H3 视频 VAE 优先选用 fp16；\n4. 修复在线更新器因 jsDelivr 7天本地缓存导致顶栏绿灯不自动闪烁的问题：禁用 Chromium 本地 HTTP 缓存并升级为三路并发取最新版；启用 R 修订号体系。",
+    "changelog":  "1. 新增「Turbo Pro · 4步极速稳画」工作流模式：优先匹配 LightX2V Turbo Fusion 4步 v1.0 三合一融合 LoRA / Turbo v4，自动串联双流 Sigma Shift（视频12/音频3）、ComfyUI 原生 BlockSparseAttention（Sol-Attn 块稀疏加速）、TE-Speed-MiniMaxH3 块缓存与 H3 TST 时序稳态防崩补丁（抑制闪烁与四肢错位变形），并支持卡片内一键开关；2. 修复 SelfLift 漏挂 UniBlockSwapTE / UniBlockSwap 导致 16GB 显卡加载 32B 编码器卡顿十余分钟的瓶颈；3. 升级 4/8 步 LoRA 智能择优引擎，全面兼容 Turbo Fusion v1.0、官方 4步 v1.0、Larry Turbo v4 及阿里 PAI PDD 蒸馏 LoRA；4. 全面更新画布「模型下载与安装」指南，新增国内魔搭社区免梯子直连入口与最新加速插件清单。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
-    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R1/OpenCanvasUI_Patch_v1.5.4R1.zip",
-    "package_sha256":  "f1f75bdf8983efbe65cc62db56a5883597532a4e72cdfe6502a98b2dda91017e",
+    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R2/OpenCanvasUI_Patch_v1.5.4R2.zip",
+    "package_sha256":  "a352c5fb44caf15779512eed443dad737003fcd6c6155e269d31a025d30e67bb",
     "history":  [
+                    {
+                        "version":  "1.5.4R2",
+                        "date":  "2026-12-21",
+                        "notes":  "1. 新增「Turbo Pro · 4步极速稳画」工作流模式：优先匹配 LightX2V Turbo Fusion 4步 v1.0 三合一融合 LoRA / Turbo v4，自动串联双流 Sigma Shift（视频12/音频3）、ComfyUI 原生 BlockSparseAttention（Sol-Attn 块稀疏加速）、TE-Speed-MiniMaxH3 块缓存与 H3 TST 时序稳态防崩补丁（抑制闪烁与四肢错位变形），并支持卡片内一键开关；2. 修复 SelfLift 漏挂 UniBlockSwapTE / UniBlockSwap 导致 16GB 显卡加载 32B 编码器卡顿十余分钟的瓶颈；3. 升级 4/8 步 LoRA 智能择优引擎，全面兼容 Turbo Fusion v1.0、官方 4步 v1.0、Larry Turbo v4 及阿里 PAI PDD 蒸馏 LoRA；4. 全面更新画布「模型下载与安装」指南，新增国内魔搭社区免梯子直连入口与最新加速插件清单。"
+                    },
                     {
                         "version":  "1.5.4R1",
                         "date":  "2026-12-21",
@@ -39,9 +44,8 @@
                     }
                 ],
     "files":  {
-                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R1/OpenCanvasUI_Patch_v1.5.4R1.zip",
-                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R1/OpenCanvasUI_Patch_v1.5.4R1.zip",
-                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R1/OpenCanvasUI_Patch_v1.5.4R1.zip",
-                  "small_exe":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R1/OpenCanvasUI_Update_1.5.4R1_Small.exe"
+                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R2/OpenCanvasUI_Patch_v1.5.4R2.zip",
+                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R2/OpenCanvasUI_Patch_v1.5.4R2.zip",
+                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R2/OpenCanvasUI_Patch_v1.5.4R2.zip"
               }
 }
