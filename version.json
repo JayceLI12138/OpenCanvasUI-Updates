@@ -1,12 +1,17 @@
 {
-    "version":  "1.5.4R2",
+    "version":  "1.5.4R3",
     "date":  "2026-12-21",
-    "changelog":  "1. 新增「Turbo Pro · 4步极速稳画」工作流模式：优先匹配 LightX2V Turbo Fusion 4步 v1.0 三合一融合 LoRA / Turbo v4，自动串联双流 Sigma Shift（视频12/音频3）、ComfyUI 原生 BlockSparseAttention（Sol-Attn 块稀疏加速）、TE-Speed-MiniMaxH3 块缓存与 H3 TST 时序稳态防崩补丁（抑制闪烁与四肢错位变形），并支持卡片内一键开关；2. 修复 SelfLift 漏挂 UniBlockSwapTE / UniBlockSwap 导致 16GB 显卡加载 32B 编码器卡顿十余分钟的瓶颈；3. 升级 4/8 步 LoRA 智能择优引擎，全面兼容 Turbo Fusion v1.0、官方 4步 v1.0、Larry Turbo v4 及阿里 PAI PDD 蒸馏 LoRA；4. 全面更新画布「模型下载与安装」指南，新增国内魔搭社区免梯子直连入口与最新加速插件清单。",
+    "changelog":  "1. 修复 MiniMax H3 Pruned/W4A8 主模型与未剪枝 LoRA（如 Larry Turbo v4）结构不匹配报错：新增 Pruned/完整版主模型与 LoRA 架构自动隔离守卫，自动精准匹配兼容的 Fusion 4步 v1.0 Pruned / 官方 v1.0 权重；2. 修复顶栏左上角与欢迎页版本号未随热更新同步的问题，改为构建时自动读取 package.json.displayVersion，彻底杜绝内外版本不一致。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
-    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R2/OpenCanvasUI_Patch_v1.5.4R2.zip",
-    "package_sha256":  "a352c5fb44caf15779512eed443dad737003fcd6c6155e269d31a025d30e67bb",
+    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R3/OpenCanvasUI_Patch_v1.5.4R3.zip",
+    "package_sha256":  "3f23e9b72176ad3f978ccd03e24bbf3f573bd141e94b2b93859901193a667da7",
     "history":  [
+                    {
+                        "version":  "1.5.4R3",
+                        "date":  "2026-12-21",
+                        "notes":  "1. 修复 MiniMax H3 Pruned/W4A8 主模型与未剪枝 LoRA（如 Larry Turbo v4）结构不匹配报错：新增 Pruned/完整版主模型与 LoRA 架构自动隔离守卫，自动精准匹配兼容的 Fusion 4步 v1.0 Pruned / 官方 v1.0 权重；2. 修复顶栏左上角与欢迎页版本号未随热更新同步的问题，改为构建时自动读取 package.json.displayVersion，彻底杜绝内外版本不一致。"
+                    },
                     {
                         "version":  "1.5.4R2",
                         "date":  "2026-12-21",
@@ -44,8 +49,8 @@
                     }
                 ],
     "files":  {
-                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R2/OpenCanvasUI_Patch_v1.5.4R2.zip",
-                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R2/OpenCanvasUI_Patch_v1.5.4R2.zip",
-                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R2/OpenCanvasUI_Patch_v1.5.4R2.zip"
+                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R3/OpenCanvasUI_Patch_v1.5.4R3.zip",
+                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R3/OpenCanvasUI_Patch_v1.5.4R3.zip",
+                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R3/OpenCanvasUI_Patch_v1.5.4R3.zip"
               }
 }
