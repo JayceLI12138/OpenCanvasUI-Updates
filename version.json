@@ -1,12 +1,17 @@
 {
-    "version":  "1.5.4",
+    "version":  "1.5.4R1",
     "date":  "2026-12-21",
-    "changelog":  "1. 重构升级为「专业多轨非线性视频剪辑工作台」：新增左栏画布素材库（缩略图勾选、单个点+或直接拖入任意轨道，打开不再自作主张全塞画布视频）\n2. 无限多轨编辑与实时叠画预览：默认 V1 主轨 + V2 叠画轨 + A1/A2 音频轨 + T1 独立字幕轨，支持无限新增视频轨/音频轨、删除空白轨道、独立隐藏/静音、叠画缩放与透明度调节、磁吸对齐 V1，后端 ffmpeg 全链路真实叠画与精准混音\n3. 实时拖动刷帧与自由缩放窗口：全局进度条与时间尺红线播放头支持连续拖动实时刷帧；窗口支持八向拖拽自由缩放/移动、一键铺满全屏及拖动分隔条调节时间轴高度\n4. 专业快捷键与深色视觉美化：Delete/Backspace 删除选中（支持 Ctrl 多选批量删）、S/Ctrl+B 一刀分割、I/O 设入出点、左右键逐帧微调、Ctrl+Z/Y 撤销重做、Ctrl+滚轮缩放时间轴、片段左右边缘直接鼠标拖边裁切；全面替换为极简深色纤细圆角自定义滚动条\n5. 优化云端自动更新线路为 @main 秒级刷新，彻底消除 CDN 旧缓存延迟",
+    "changelog":  "1. 画布 ↔ ComfyUI 任务取消/中断实时双向同步：ComfyUI 侧中断或清空队列时画布毫秒级同步停止归零，画布点击停止/清除任务时同步取消排队并中断 ComfyUI 运行中任务；\n2. 顶栏恢复本机 ComfyUI 实时连接状态指示灯（绿灯已连接/红灯未连接一键启动）与 10 秒后台心跳自动重连；\n3. 修复 16G 显存 UniBlockSwap 显存优化因可选插件缺失被整组跳过的卡死 Bug（改为各节点独立挂载），并统一 MiniMax H3 视频 VAE 优先选用 fp16；\n4. 启用 R 修订号体系（小修复发 R1/R2，大功能再升主版本），支持一键无感热更新。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
-    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4/OpenCanvasUI_Patch_v1.5.4.zip",
-    "package_sha256":  "4d894155192c1d9a55a5a79e9ab86d9e6d6a50713c3fbc47688bdeff71e143ee",
+    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R1/OpenCanvasUI_Patch_v1.5.4R1.zip",
+    "package_sha256":  "395c32483cea571769c2d6a8eb966f3d9cbcc85034b4b82658d7eee4434ed432",
     "history":  [
+                    {
+                        "version":  "1.5.4R1",
+                        "date":  "2026-12-21",
+                        "notes":  "1. 画布 ↔ ComfyUI 任务取消/中断实时双向同步：ComfyUI 侧中断或清空队列时画布毫秒级同步停止归零，画布点击停止/清除任务时同步取消排队并中断 ComfyUI 运行中任务；\n2. 顶栏恢复本机 ComfyUI 实时连接状态指示灯（绿灯已连接/红灯未连接一键启动）与 10 秒后台心跳自动重连；\n3. 修复 16G 显存 UniBlockSwap 显存优化因可选插件缺失被整组跳过的卡死 Bug（改为各节点独立挂载），并统一 MiniMax H3 视频 VAE 优先选用 fp16；\n4. 启用 R 修订号体系（小修复发 R1/R2，大功能再升主版本），支持一键无感热更新。"
+                    },
                     {
                         "version":  "1.5.4",
                         "date":  "2026-12-21",
@@ -34,9 +39,9 @@
                     }
                 ],
     "files":  {
-                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4/OpenCanvasUI_Patch_v1.5.4.zip",
-                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4/OpenCanvasUI_Patch_v1.5.4.zip",
-                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4/OpenCanvasUI_Patch_v1.5.4.zip",
-                  "small_exe":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4/OpenCanvasUI_Update_1.5.4_Small.exe"
+                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R1/OpenCanvasUI_Patch_v1.5.4R1.zip",
+                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R1/OpenCanvasUI_Patch_v1.5.4R1.zip",
+                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R1/OpenCanvasUI_Patch_v1.5.4R1.zip",
+                  "small_exe":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R1/OpenCanvasUI_Update_1.5.4R1_Small.exe"
               }
 }
