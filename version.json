@@ -1,12 +1,17 @@
 {
-    "version":  "1.5.2",
+    "version":  "1.5.3",
     "date":  "2026-12-21",
-    "changelog":  "1. 新增「云端自动检查更新与一键升级」：顶栏最右侧常驻「更新」按钮与灰/翠绿呼吸 LED 指示灯，支持启动检查与每 60 秒后台静默检测、跨多代版本更新日志展示、一键下载校验与 Win11 零黑窗自动覆盖升级（零 C 盘写入）\n2. 修复智能体 MCP 服务开关勾选保存后重开变回关闭的问题：改为勾选即自动保存并实时启动，且与弹窗底部「保存设置」联动\n3. 建立「一次装大包、后续免卸载小包直接覆盖」体系：自动登记安装目录与底包标识，后续在线更新与小包覆盖无需卸载，完整保留插件依赖、ComfyUI、模型与用户配置\n4. 整合 v1.5.1「云端 ComfyUI 智能连接」（支持晨羽智算、仙宫云、AutoDL、RunPod 及 SSH 隧道）与智能体悬浮球默认靠右停靠，延续 9 国多语言支持",
+    "changelog":  "1. 新增「内置可视化视频剪辑工作台」：顶栏新增「视频剪辑」一键入口，自动导入当前画布（或框选）视频卡片，彻底解绑 ComfyUI 路径依赖，纯云端/离线用户也能直接调用内置 ffmpeg 剪片导出\n2. 剪映式多轨时间轴与核心剪辑工具：支持实时联播预览、入点/出点精准裁剪、播放头「一刀分割」快速切除穿帮帧、拖拽调整镜头顺序、0.5x~2.0x 变速、逐段原声音量与一键静音\n3. 真实转场、BGM 混音与字幕压制：支持片段间一键切换硬切/柔和叠化/黑场过渡/溶解/推拉/擦除转场（ffmpeg xfade），支持独立 BGM 音轨自动循环淡入淡出与片段中文字幕自动压制\n4. 新增 AI 续镜神器「截帧回插画布」与「一键导出并回插画布」：可提取当前播放画面高清 PNG 直接插回画布做下一镜首尾帧参考，导出支持 1080p/720p 与 9:16/16:9/1:1 画幅并实时显示渲染进度",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
-    "package_url":  "",
-    "package_sha256":  "",
+    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.3/OpenCanvasUI_Patch_v1.5.3.zip",
+    "package_sha256":  "28b73e5b4a65af7bab31a649b4b2c5177fbdae5c351813eed3115390feb99bb0",
     "history":  [
+                    {
+                        "version":  "1.5.3",
+                        "date":  "2026-12-21",
+                        "notes":  "1. 新增「内置可视化视频剪辑工作台」：顶栏新增「视频剪辑」一键入口，自动导入当前画布（或框选）视频卡片，彻底解绑 ComfyUI 路径依赖，纯云端/离线用户也能直接调用内置 ffmpeg 剪片导出\n2. 剪映式多轨时间轴与核心剪辑工具：支持实时联播预览、入点/出点精准裁剪、播放头「一刀分割」快速切除穿帮帧、拖拽调整镜头顺序、0.5x~2.0x 变速、逐段原声音量与一键静音\n3. 真实转场、BGM 混音与字幕压制：支持片段间一键切换硬切/柔和叠化/黑场过渡/溶解/推拉/擦除转场（ffmpeg xfade），支持独立 BGM 音轨自动循环淡入淡出与片段中文字幕自动压制\n4. 新增 AI 续镜神器「截帧回插画布」与「一键导出并回插画布」：可提取当前播放画面高清 PNG 直接插回画布做下一镜首尾帧参考，导出支持 1080p/720p 与 9:16/16:9/1:1 画幅并实时显示渲染进度"
+                    },
                     {
                         "version":  "1.5.2",
                         "date":  "2026-12-21",
@@ -24,6 +29,9 @@
                     }
                 ],
     "files":  {
-
+                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.3/OpenCanvasUI_Patch_v1.5.3.zip",
+                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.3/OpenCanvasUI_Patch_v1.5.3.zip",
+                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.3/OpenCanvasUI_Patch_v1.5.3.zip",
+                  "small_exe":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.3/OpenCanvasUI_Update_1.5.3_Small.exe"
               }
 }
