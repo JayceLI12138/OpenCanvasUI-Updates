@@ -1,12 +1,17 @@
 {
-    "version":  "1.5.5R1",
+    "version":  "1.5.5R2",
     "date":  "2026-12-26",
-    "changelog":  "1. 单份文件落盘全链路加固：修复视频/音频产出卡在自动保存移动文件后可能断链的隐患，确保生成卡与产出卡统一指向唯一本地文件，100% 正常播放且磁盘不留双份；2. 新建节点默认定位优化：新建卡片自动落在当前视口中心或右侧空位并防重叠，不再回落到画布最左侧；3. 全量视频架构（MiniMax H3 / Wan 2.2 / LTX 2.5 / LTX 2.3）与生图架构（FLUX.2 / FLUX.1 / 千问 2.1 / Z-Image）全部补齐显卡档位自动选模栏；4. 更新画布「模型下载与安装」指南，加入 Wan 2.2 TI2V-5B、FLUX.2 [klein] 4B 与千问 INT8 国内免梯子直连入口。",
+    "changelog":  "1. 新增顶部版本号后方「MCP 实时操控指示灯」：接入外部 Agent 时亮翠绿灯、执行画布操控时脉冲高亮并悬浮展示工具名，MCP 关闭或超时断开自动灭灯，点击直达 MCP 设置；2. 彻底修复开启「自动单份保存」后生成视频/图片可能出现左卡灰屏（file:/// 编码不兼容）与右卡「本地视频路径未找到」的问题：调整为先原子移动落盘再统一以 opencanvas-file:// 流式协议同步给生产卡片、产出卡片与任务历史，并补全全格式 MIME 支持。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
-    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R1/OpenCanvasUI_Patch_v1.5.5R1.zip",
-    "package_sha256":  "bddaaa99201e9c1b912becdf1b87355d3f83d58a01536fd04d24121f5807ef96",
+    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R2/OpenCanvasUI_Patch_v1.5.5R2.zip",
+    "package_sha256":  "e96eb426864f35ceb41031c06b5cc64e31957832c8e31d84304b256e8ec0c708",
     "history":  [
+                    {
+                        "version":  "1.5.5R2",
+                        "date":  "2026-12-26",
+                        "notes":  "1. 新增顶部版本号后方「MCP 实时操控指示灯」：接入外部 Agent 时亮翠绿灯、执行画布操控时脉冲高亮并悬浮展示工具名，MCP 关闭或超时断开自动灭灯，点击直达 MCP 设置；2. 彻底修复开启「自动单份保存」后生成视频/图片可能出现左卡灰屏（file:/// 编码不兼容）与右卡「本地视频路径未找到」的问题：调整为先原子移动落盘再统一以 opencanvas-file:// 流式协议同步给生产卡片、产出卡片与任务历史，并补全全格式 MIME 支持。"
+                    },
                     {
                         "version":  "1.5.5R1",
                         "date":  "2026-12-26",
@@ -69,8 +74,8 @@
                     }
                 ],
     "files":  {
-                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R1/OpenCanvasUI_Patch_v1.5.5R1.zip",
-                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R1/OpenCanvasUI_Patch_v1.5.5R1.zip",
-                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R1/OpenCanvasUI_Patch_v1.5.5R1.zip"
+                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R2/OpenCanvasUI_Patch_v1.5.5R2.zip",
+                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R2/OpenCanvasUI_Patch_v1.5.5R2.zip",
+                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R2/OpenCanvasUI_Patch_v1.5.5R2.zip"
               }
 }
