@@ -1,12 +1,17 @@
 {
-    "version":  "1.5.5R4",
+    "version":  "1.5.5R5",
     "date":  "2026-12-26",
-    "changelog":  "1. Wan 2.2 全面升级极速 4 步 LoRA 支持：新增自动识别 FastWan 5B (Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16) 与 LightX2V / Lightning 4 步加速 LoRA（自动匹配 4 步采样与 cfg=1.0），并在 Wan 2.2 面板新增「⚡ 一键 4 步极速」与「💎 原生 20 步画质」快捷切换按钮；2. 同步更新画布「模型下载与安装」指南，新增 Wan 2.2 5B FastWan 与 A14B LightX2V 加速 LoRA 的 HF-Mirror 国内直连下载地址；3. 修复智能体 MCP 驱动故事线工作台（editor 节点）时事件载荷不匹配导致无法远程启动的问题，并补全故事线成片 localPath 自动回写。",
+    "changelog":  "1. 新增「ComfyUI 内存死锁自愈守卫」：后台实时结合内存/显存遥测与采样心跳，自动识别因中断大模型加载或误选 65GB BF16 导致的「内存 ≥94% · 显存闲置 · 0 步停滞超 2 分钟」假死状态，顶部弹出醒目自愈横幅，提供「一键重启 ComfyUI 并自动重跑」与「全自动自愈开/关」开关；2. 顶栏新增常驻「重启 ComfyUI」手动急救按钮（位于清理显存旁，仅本机模式显示，同时开放 MCP restart_comfy），一键清僵尸内存并自动拉起整合包重连；3. 新增 65GB BF16 权重内存高危防呆：在视频卡片与故事线 CLIP/主模型下拉框中自动标注「⚠️ 内存高危(65GB+易卡死，建议改选 nvfp4/int8)」并弹出红字预警；4. 修复参考图/视频节点标题包含 |、: 等 Windows 非法字符时上传 ComfyUI 报 500 错误的问题（底层自动文件名消毒）。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
-    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R4/OpenCanvasUI_Patch_v1.5.5R4.zip",
-    "package_sha256":  "3df19f2ca2e34f23b062a739b3f9cb3c0aab335790fb16ceb2bc4fdd83726cba",
+    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R5/OpenCanvasUI_Patch_v1.5.5R5.zip",
+    "package_sha256":  "c1a4fae9f0ef32302457e25327cf1c7493f6e553b549c5d1872d4457874caf66",
     "history":  [
+                    {
+                        "version":  "1.5.5R5",
+                        "date":  "2026-12-26",
+                        "notes":  "1. 新增「ComfyUI 内存死锁自愈守卫」：后台实时结合内存/显存遥测与采样心跳，自动识别因中断大模型加载或误选 65GB BF16 导致的「内存 ≥94% · 显存闲置 · 0 步停滞超 2 分钟」假死状态，顶部弹出醒目自愈横幅，提供「一键重启 ComfyUI 并自动重跑」与「全自动自愈开/关」开关；2. 顶栏新增常驻「重启 ComfyUI」手动急救按钮（位于清理显存旁，仅本机模式显示，同时开放 MCP restart_comfy），一键清僵尸内存并自动拉起整合包重连；3. 新增 65GB BF16 权重内存高危防呆：在视频卡片与故事线 CLIP/主模型下拉框中自动标注「⚠️ 内存高危(65GB+易卡死，建议改选 nvfp4/int8)」并弹出红字预警；4. 修复参考图/视频节点标题包含 |、: 等 Windows 非法字符时上传 ComfyUI 报 500 错误的问题（底层自动文件名消毒）。"
+                    },
                     {
                         "version":  "1.5.5R4",
                         "date":  "2026-12-26",
@@ -84,8 +89,8 @@
                     }
                 ],
     "files":  {
-                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R4/OpenCanvasUI_Patch_v1.5.5R4.zip",
-                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R4/OpenCanvasUI_Patch_v1.5.5R4.zip",
-                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R4/OpenCanvasUI_Patch_v1.5.5R4.zip"
+                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R5/OpenCanvasUI_Patch_v1.5.5R5.zip",
+                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R5/OpenCanvasUI_Patch_v1.5.5R5.zip",
+                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R5/OpenCanvasUI_Patch_v1.5.5R5.zip"
               }
 }
