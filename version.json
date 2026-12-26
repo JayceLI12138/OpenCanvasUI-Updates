@@ -1,16 +1,16 @@
 {
     "version":  "1.5.4R5",
     "date":  "2026-12-26",
-    "changelog":  "1. MCP 智能体权限全面升级（由 8 项扩展至 22 项完整掌控权限）：新增画布全生命周期管理（canvas_list / canvas_create / canvas_switch / canvas_rename / canvas_delete / canvas_save / canvas_clear），支持 Agent 自动新建与切换独立画布；2. 新增节点与连线完整编排权限（canvas_delete_node / canvas_move_node / canvas_disconnect / canvas_fit_view），支持自动排版与视口聚焦；3. 新增视频尾帧精准提取上画布（canvas_extract_frame）与内置多轨剪辑无损成片回插画布（canvas_assemble_video），原生打通首尾帧像素级连贯接镜工作流；4. 新增 ComfyUI 显存释放与重扫控制（canvas_comfy_action），放开高级生成参数；5. 修复新建生成卡片加载态预览区底部出现 42px 黑色空隙与双层内边框错位的显示问题，并优化顶栏按钮紧凑间距确保右侧更新按钮始终完整显示。",
+    "changelog":  "1. 新增全模型「自定义像素尺寸」设置：全面支持 MiniMax H3、LTX 2.3/2.5、千问 2.1 (Qwen-Image)、Z-Image 及 SDXL/SD1.5 自定义宽高（px），内置一键横竖互换 ⇄ 与自动对齐 32 倍数防报错保护，视频超 720P 自动给出 16G 显存建议提示；2. MCP 智能体权限全面升级（由 8 项扩展至 22 项全权控制）：新增画布新建/切换/重命名/删除/保存/清空、节点删除/排版/断线/视口聚焦、视频尾帧精准提取上画布（canvas_extract_frame）、多轨剪辑无损合片回插画布（canvas_assemble_video）及 ComfyUI 显存控制；3. 优化千问 2.1 默认 CLIP 编码器择优策略，优先匹配 qwen3vl_8b_int8_convrot 避免 16G 显存加载 bf16 缓慢卡顿；4. 修复生成卡片加载态预览区底部空隙与双边框错位显示问题，并优化顶栏间距防止右侧更新按钮溢出。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
     "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R5/OpenCanvasUI_Patch_v1.5.4R5.zip",
-    "package_sha256":  "d306bbc8c306c7cf86f38411f8086b8f305d572c80074be1c87bab6ef6318206",
+    "package_sha256":  "08224a806a788f3b421106cdbf2ea5d1e0b0cb984175370230c79245a36bc74d",
     "history":  [
                     {
                         "version":  "1.5.4R5",
                         "date":  "2026-12-26",
-                        "notes":  "1. MCP 智能体权限全面升级（由 8 项扩展至 22 项完整掌控权限）：新增画布全生命周期管理（canvas_list / canvas_create / canvas_switch / canvas_rename / canvas_delete / canvas_save / canvas_clear），支持 Agent 自动新建与切换独立画布；2. 新增节点与连线完整编排权限（canvas_delete_node / canvas_move_node / canvas_disconnect / canvas_fit_view），支持自动排版与视口聚焦；3. 新增视频尾帧精准提取上画布（canvas_extract_frame）与内置多轨剪辑无损成片回插画布（canvas_assemble_video），原生打通首尾帧像素级连贯接镜工作流；4. 新增 ComfyUI 显存释放与重扫控制（canvas_comfy_action），放开高级生成参数；5. 修复新建生成卡片加载态预览区底部出现 42px 黑色空隙与双层内边框错位的显示问题，并优化顶栏按钮紧凑间距确保右侧更新按钮始终完整显示。"
+                        "notes":  "1. 新增全模型「自定义像素尺寸」设置：全面支持 MiniMax H3、LTX 2.3/2.5、千问 2.1 (Qwen-Image)、Z-Image 及 SDXL/SD1.5 自定义宽高（px），内置一键横竖互换 ⇄ 与自动对齐 32 倍数防报错保护，视频超 720P 自动给出 16G 显存建议提示；2. MCP 智能体权限全面升级（由 8 项扩展至 22 项全权控制）：新增画布新建/切换/重命名/删除/保存/清空、节点删除/排版/断线/视口聚焦、视频尾帧精准提取上画布（canvas_extract_frame）、多轨剪辑无损合片回插画布（canvas_assemble_video）及 ComfyUI 显存控制；3. 优化千问 2.1 默认 CLIP 编码器择优策略，优先匹配 qwen3vl_8b_int8_convrot 避免 16G 显存加载 bf16 缓慢卡顿；4. 修复生成卡片加载态预览区底部空隙与双边框错位显示问题，并优化顶栏间距防止右侧更新按钮溢出。"
                     },
                     {
                         "version":  "1.5.4R4",
