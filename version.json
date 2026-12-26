@@ -1,12 +1,17 @@
 {
-    "version":  "1.5.4R5",
+    "version":  "1.5.5",
     "date":  "2026-12-26",
-    "changelog":  "1. 新增全模型「自定义像素尺寸」设置：全面支持 MiniMax H3、LTX 2.3/2.5、千问 2.1 (Qwen-Image)、Z-Image 及 SDXL/SD1.5 自定义宽高（px），内置一键横竖互换 ⇄ 与自动对齐 32 倍数防报错保护，视频超 720P 自动给出 16G 显存建议提示；2. MCP 智能体权限全面升级（由 8 项扩展至 22 项全权控制）：新增画布新建/切换/重命名/删除/保存/清空、节点删除/排版/断线/视口聚焦、视频尾帧精准提取上画布（canvas_extract_frame）、多轨剪辑无损合片回插画布（canvas_assemble_video）及 ComfyUI 显存控制；3. 优化千问 2.1 默认 CLIP 编码器择优策略，优先匹配 qwen3vl_8b_int8_convrot 避免 16G 显存加载 bf16 缓慢卡顿；4. 修复生成卡片加载态预览区底部空隙与双边框错位显示问题，并优化顶栏间距防止右侧更新按钮溢出。",
+    "changelog":  "1. 画布智能防重叠自动排版与一键整理：自动弹出产出卡、截帧卡与 MCP 建卡时智能计算 9:16 竖屏高度自动避让周边卡片（不移动用户手动拖动的卡片），底部新增「自动整理排版」一键拓扑排布按钮（同时开放 MCP canvas_auto_layout）；2. 新增「显卡档位自动选模栏」：视频/图片模型面板顶部自动检测本机显卡显存，提供 8G 入门 / 12G 均衡 / 16G 甜点 / 24G+ 旗舰四档一键匹配最佳量化 UNet/CLIP/VAE/分辨率；3. 原生接入 Wan 2.2 视频（TI2V-5B / A14B，默认分块 VAE 防爆显存）与 FLUX.2 [klein/dev]（4步极速，原生 ReferenceLatent 多图参考）/ FLUX.1 生图；4. 磁盘单份落盘去重：视频导出自动清理 VHS 无声中间视频与元数据 PNG，自动保存目录采用移动代替双份拷贝，资产库与视频剪辑器按路径去重不再重复显示。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
-    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R5/OpenCanvasUI_Patch_v1.5.4R5.zip",
-    "package_sha256":  "08224a806a788f3b421106cdbf2ea5d1e0b0cb984175370230c79245a36bc74d",
+    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5/OpenCanvasUI_Patch_v1.5.5.zip",
+    "package_sha256":  "56fe5df3797e597dfaa3d93e84daaa210ca2af6d6c8e187b14862ad3e30f9910",
     "history":  [
+                    {
+                        "version":  "1.5.5",
+                        "date":  "2026-12-26",
+                        "notes":  "1. 画布智能防重叠自动排版与一键整理：自动弹出产出卡、截帧卡与 MCP 建卡时智能计算 9:16 竖屏高度自动避让周边卡片（不移动用户手动拖动的卡片），底部新增「自动整理排版」一键拓扑排布按钮（同时开放 MCP canvas_auto_layout）；2. 新增「显卡档位自动选模栏」：视频/图片模型面板顶部自动检测本机显卡显存，提供 8G 入门 / 12G 均衡 / 16G 甜点 / 24G+ 旗舰四档一键匹配最佳量化 UNet/CLIP/VAE/分辨率；3. 原生接入 Wan 2.2 视频（TI2V-5B / A14B，默认分块 VAE 防爆显存）与 FLUX.2 [klein/dev]（4步极速，原生 ReferenceLatent 多图参考）/ FLUX.1 生图；4. 磁盘单份落盘去重：视频导出自动清理 VHS 无声中间视频与元数据 PNG，自动保存目录采用移动代替双份拷贝，资产库与视频剪辑器按路径去重不再重复显示。"
+                    },
                     {
                         "version":  "1.5.4R5",
                         "date":  "2026-12-26",
@@ -59,8 +64,8 @@
                     }
                 ],
     "files":  {
-                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R5/OpenCanvasUI_Patch_v1.5.4R5.zip",
-                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R5/OpenCanvasUI_Patch_v1.5.4R5.zip",
-                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R5/OpenCanvasUI_Patch_v1.5.4R5.zip"
+                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5/OpenCanvasUI_Patch_v1.5.5.zip",
+                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5/OpenCanvasUI_Patch_v1.5.5.zip",
+                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5/OpenCanvasUI_Patch_v1.5.5.zip"
               }
 }
