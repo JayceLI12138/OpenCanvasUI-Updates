@@ -1,12 +1,17 @@
 {
-    "version":  "1.5.4R4",
-    "date":  "2026-12-22",
-    "changelog":  "1. 修复「Turbo Pro · 4步极速稳画」4步采样默认叠加 Sol-Attn / TE-Speed / TST 导致去噪不足出现马赛克的问题：经实机对比验证，改为默认纯净 4步 Turbo Fusion v1.0 无损直出（4步采样约16~35秒，画面高清锐利且防肢体变形）；2. 将 Sol-Attn 稀疏加速、TE-Speed 块缓存、TST 时序稳态调整为进阶可选开关（默认关闭，仅建议 8步/20步 或 10秒以上长片使用），并对 Sol-Attn 与 TE-Speed 增加互斥防冲突保护。",
+    "version":  "1.5.4R5",
+    "date":  "2026-12-26",
+    "changelog":  "1. MCP 智能体权限全面升级（由 8 项扩展至 22 项完整掌控权限）：新增画布全生命周期管理（canvas_list / canvas_create / canvas_switch / canvas_rename / canvas_delete / canvas_save / canvas_clear），支持 Agent 自动新建与切换独立画布；2. 新增节点与连线完整编排权限（canvas_delete_node / canvas_move_node / canvas_disconnect / canvas_fit_view），支持自动排版与视口聚焦；3. 新增视频尾帧精准提取上画布（canvas_extract_frame）与内置多轨剪辑无损成片回插画布（canvas_assemble_video），原生打通首尾帧像素级连贯接镜工作流；4. 新增 ComfyUI 显存释放与重扫控制（canvas_comfy_action），并全面放开节点高级生成参数配置。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
-    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R4/OpenCanvasUI_Patch_v1.5.4R4.zip",
-    "package_sha256":  "c3a3c16643c5b31288aa4cb2c2b7419b8f252b7ad3a1af601deb3058e5821028",
+    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R5/OpenCanvasUI_Patch_v1.5.4R5.zip",
+    "package_sha256":  "f0db719aadad750955368e21d042ba582a1dc9f79433bc36fa9fdf8504351bed",
     "history":  [
+                    {
+                        "version":  "1.5.4R5",
+                        "date":  "2026-12-26",
+                        "notes":  "1. MCP 智能体权限全面升级（由 8 项扩展至 22 项完整掌控权限）：新增画布全生命周期管理（canvas_list / canvas_create / canvas_switch / canvas_rename / canvas_delete / canvas_save / canvas_clear），支持 Agent 自动新建与切换独立画布；2. 新增节点与连线完整编排权限（canvas_delete_node / canvas_move_node / canvas_disconnect / canvas_fit_view），支持自动排版与视口聚焦；3. 新增视频尾帧精准提取上画布（canvas_extract_frame）与内置多轨剪辑无损成片回插画布（canvas_assemble_video），原生打通首尾帧像素级连贯接镜工作流；4. 新增 ComfyUI 显存释放与重扫控制（canvas_comfy_action），并全面放开节点高级生成参数配置。"
+                    },
                     {
                         "version":  "1.5.4R4",
                         "date":  "2026-12-22",
@@ -54,8 +59,8 @@
                     }
                 ],
     "files":  {
-                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R4/OpenCanvasUI_Patch_v1.5.4R4.zip",
-                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R4/OpenCanvasUI_Patch_v1.5.4R4.zip",
-                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R4/OpenCanvasUI_Patch_v1.5.4R4.zip"
+                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R5/OpenCanvasUI_Patch_v1.5.4R5.zip",
+                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R5/OpenCanvasUI_Patch_v1.5.4R5.zip",
+                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.4R5/OpenCanvasUI_Patch_v1.5.4R5.zip"
               }
 }
