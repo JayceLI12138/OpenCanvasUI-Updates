@@ -1,12 +1,17 @@
 {
-    "version":  "1.5.5R3",
+    "version":  "1.5.5R4",
     "date":  "2026-12-26",
-    "changelog":  "修复 FLUX.2 [klein/dev] 与 FLUX.1 在 16GB 及以下显存机器上因全图非分块 VAEDecode 触发显存顶满与 CUDA 死锁卡顿的问题：统一升级为原生 VAEDecodeTiled 分块解码（tile_size=512, overlap=64），FLUX.2 [klein] 4B 1K 出图耗时由数分钟卡顿优化至 6 秒极速完成！",
+    "changelog":  "1. Wan 2.2 全面升级极速 4 步 LoRA 支持：新增自动识别 FastWan 5B (Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16) 与 LightX2V / Lightning 4 步加速 LoRA（自动匹配 4 步采样与 cfg=1.0），并在 Wan 2.2 面板新增「⚡ 一键 4 步极速」与「💎 原生 20 步画质」快捷切换按钮；2. 同步更新画布「模型下载与安装」指南，新增 Wan 2.2 5B FastWan 与 A14B LightX2V 加速 LoRA 的 HF-Mirror 国内直连下载地址。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
-    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R3/OpenCanvasUI_Patch_v1.5.5R3.zip",
-    "package_sha256":  "1d4fc217fd6af46be4e38ea3b15d48492e39ff33b52854e1934e7f74265414c6",
+    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R4/OpenCanvasUI_Patch_v1.5.5R4.zip",
+    "package_sha256":  "92c09986bb06e4cd8ba8b3323066539baa15c456a9cf007a2499ae65e212699e",
     "history":  [
+                    {
+                        "version":  "1.5.5R4",
+                        "date":  "2026-12-26",
+                        "notes":  "1. Wan 2.2 全面升级极速 4 步 LoRA 支持：新增自动识别 FastWan 5B (Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16) 与 LightX2V / Lightning 4 步加速 LoRA（自动匹配 4 步采样与 cfg=1.0），并在 Wan 2.2 面板新增「⚡ 一键 4 步极速」与「💎 原生 20 步画质」快捷切换按钮；2. 同步更新画布「模型下载与安装」指南，新增 Wan 2.2 5B FastWan 与 A14B LightX2V 加速 LoRA 的 HF-Mirror 国内直连下载地址。"
+                    },
                     {
                         "version":  "1.5.5R3",
                         "date":  "2026-12-26",
@@ -79,8 +84,8 @@
                     }
                 ],
     "files":  {
-                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R3/OpenCanvasUI_Patch_v1.5.5R3.zip",
-                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R3/OpenCanvasUI_Patch_v1.5.5R3.zip",
-                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R3/OpenCanvasUI_Patch_v1.5.5R3.zip"
+                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R4/OpenCanvasUI_Patch_v1.5.5R4.zip",
+                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R4/OpenCanvasUI_Patch_v1.5.5R4.zip",
+                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R4/OpenCanvasUI_Patch_v1.5.5R4.zip"
               }
 }
