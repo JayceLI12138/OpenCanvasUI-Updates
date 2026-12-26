@@ -1,12 +1,17 @@
 {
-    "version":  "1.5.5",
+    "version":  "1.5.5R1",
     "date":  "2026-12-26",
-    "changelog":  "1. 画布智能防重叠自动排版与一键整理：自动弹出产出卡、截帧卡与 MCP 建卡时智能计算 9:16 竖屏高度自动避让周边卡片（不移动用户手动拖动的卡片），底部新增「自动整理排版」一键拓扑排布按钮（同时开放 MCP canvas_auto_layout）；2. 新增「显卡档位自动选模栏」：视频/图片模型面板顶部自动检测本机显卡显存，提供 8G 入门 / 12G 均衡 / 16G 甜点 / 24G+ 旗舰四档一键匹配最佳量化 UNet/CLIP/VAE/分辨率；3. 原生接入 Wan 2.2 视频（TI2V-5B / A14B，默认分块 VAE 防爆显存）与 FLUX.2 [klein/dev]（4步极速，原生 ReferenceLatent 多图参考）/ FLUX.1 生图；4. 磁盘单份落盘去重：视频导出自动清理 VHS 无声中间视频与元数据 PNG，自动保存目录采用移动代替双份拷贝，资产库与视频剪辑器按路径去重不再重复显示。",
+    "changelog":  "1. 单份文件落盘全链路加固：修复视频/音频产出卡在自动保存移动文件后可能断链的隐患，确保生成卡与产出卡统一指向唯一本地文件，100% 正常播放且磁盘不留双份；2. 新建节点默认定位优化：新建卡片自动落在当前视口中心或右侧空位并防重叠，不再回落到画布最左侧；3. 全量视频架构（MiniMax H3 / Wan 2.2 / LTX 2.5 / LTX 2.3）与生图架构（FLUX.2 / FLUX.1 / 千问 2.1 / Z-Image）全部补齐显卡档位自动选模栏；4. 更新画布「模型下载与安装」指南，加入 Wan 2.2 TI2V-5B、FLUX.2 [klein] 4B 与千问 INT8 国内免梯子直连入口。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
-    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5/OpenCanvasUI_Patch_v1.5.5.zip",
-    "package_sha256":  "56fe5df3797e597dfaa3d93e84daaa210ca2af6d6c8e187b14862ad3e30f9910",
+    "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R1/OpenCanvasUI_Patch_v1.5.5R1.zip",
+    "package_sha256":  "bddaaa99201e9c1b912becdf1b87355d3f83d58a01536fd04d24121f5807ef96",
     "history":  [
+                    {
+                        "version":  "1.5.5R1",
+                        "date":  "2026-12-26",
+                        "notes":  "1. 单份文件落盘全链路加固：修复视频/音频产出卡在自动保存移动文件后可能断链的隐患，确保生成卡与产出卡统一指向唯一本地文件，100% 正常播放且磁盘不留双份；2. 新建节点默认定位优化：新建卡片自动落在当前视口中心或右侧空位并防重叠，不再回落到画布最左侧；3. 全量视频架构（MiniMax H3 / Wan 2.2 / LTX 2.5 / LTX 2.3）与生图架构（FLUX.2 / FLUX.1 / 千问 2.1 / Z-Image）全部补齐显卡档位自动选模栏；4. 更新画布「模型下载与安装」指南，加入 Wan 2.2 TI2V-5B、FLUX.2 [klein] 4B 与千问 INT8 国内免梯子直连入口。"
+                    },
                     {
                         "version":  "1.5.5",
                         "date":  "2026-12-26",
@@ -64,8 +69,8 @@
                     }
                 ],
     "files":  {
-                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5/OpenCanvasUI_Patch_v1.5.5.zip",
-                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5/OpenCanvasUI_Patch_v1.5.5.zip",
-                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5/OpenCanvasUI_Patch_v1.5.5.zip"
+                  "patch_zip":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R1/OpenCanvasUI_Patch_v1.5.5R1.zip",
+                  "win64":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R1/OpenCanvasUI_Patch_v1.5.5R1.zip",
+                  "universal":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R1/OpenCanvasUI_Patch_v1.5.5R1.zip"
               }
 }
