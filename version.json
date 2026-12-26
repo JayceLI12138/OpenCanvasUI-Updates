@@ -1,16 +1,16 @@
 {
     "version":  "1.5.5R4",
     "date":  "2026-12-26",
-    "changelog":  "1. Wan 2.2 全面升级极速 4 步 LoRA 支持：新增自动识别 FastWan 5B (Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16) 与 LightX2V / Lightning 4 步加速 LoRA（自动匹配 4 步采样与 cfg=1.0），并在 Wan 2.2 面板新增「⚡ 一键 4 步极速」与「💎 原生 20 步画质」快捷切换按钮；2. 同步更新画布「模型下载与安装」指南，新增 Wan 2.2 5B FastWan 与 A14B LightX2V 加速 LoRA 的 HF-Mirror 国内直连下载地址。",
+    "changelog":  "1. Wan 2.2 全面升级极速 4 步 LoRA 支持：新增自动识别 FastWan 5B (Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16) 与 LightX2V / Lightning 4 步加速 LoRA（自动匹配 4 步采样与 cfg=1.0），并在 Wan 2.2 面板新增「⚡ 一键 4 步极速」与「💎 原生 20 步画质」快捷切换按钮；2. 同步更新画布「模型下载与安装」指南，新增 Wan 2.2 5B FastWan 与 A14B LightX2V 加速 LoRA 的 HF-Mirror 国内直连下载地址；3. 修复智能体 MCP 驱动故事线工作台（editor 节点）时事件载荷不匹配导致无法远程启动的问题，并补全故事线成片 localPath 自动回写。",
     "download_page":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases",
     "mirror_prefix":  "",
     "package_url":  "https://github.com/JayceLI12138/OpenCanvasUI-Updates/releases/download/v1.5.5R4/OpenCanvasUI_Patch_v1.5.5R4.zip",
-    "package_sha256":  "92c09986bb06e4cd8ba8b3323066539baa15c456a9cf007a2499ae65e212699e",
+    "package_sha256":  "3df19f2ca2e34f23b062a739b3f9cb3c0aab335790fb16ceb2bc4fdd83726cba",
     "history":  [
                     {
                         "version":  "1.5.5R4",
                         "date":  "2026-12-26",
-                        "notes":  "1. Wan 2.2 全面升级极速 4 步 LoRA 支持：新增自动识别 FastWan 5B (Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16) 与 LightX2V / Lightning 4 步加速 LoRA（自动匹配 4 步采样与 cfg=1.0），并在 Wan 2.2 面板新增「⚡ 一键 4 步极速」与「💎 原生 20 步画质」快捷切换按钮；2. 同步更新画布「模型下载与安装」指南，新增 Wan 2.2 5B FastWan 与 A14B LightX2V 加速 LoRA 的 HF-Mirror 国内直连下载地址。"
+                        "notes":  "1. Wan 2.2 全面升级极速 4 步 LoRA 支持：新增自动识别 FastWan 5B (Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16) 与 LightX2V / Lightning 4 步加速 LoRA（自动匹配 4 步采样与 cfg=1.0），并在 Wan 2.2 面板新增「⚡ 一键 4 步极速」与「💎 原生 20 步画质」快捷切换按钮；2. 同步更新画布「模型下载与安装」指南，新增 Wan 2.2 5B FastWan 与 A14B LightX2V 加速 LoRA 的 HF-Mirror 国内直连下载地址；3. 修复智能体 MCP 驱动故事线工作台（editor 节点）时事件载荷不匹配导致无法远程启动的问题，并补全故事线成片 localPath 自动回写。"
                     },
                     {
                         "version":  "1.5.5R3",
